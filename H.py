@@ -1,0 +1,7 @@
+def circumference(radius):
+    pi = 3.14159
+    return 2 * pi * radius
+
+# Example usage:
+r = float(input("Enter the radius of the circle: "))
+print("The circumference is:", circumference(r))
